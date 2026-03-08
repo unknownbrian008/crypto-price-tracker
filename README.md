@@ -13,7 +13,7 @@ A simple Python script that tracks cryptocurrency price fluctuations in real tim
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/crypto-price-tracker.git
+git clone https://github.com/unknownbrian008/crypto-price-tracker.git
 
 Navigate to the folder:
 
